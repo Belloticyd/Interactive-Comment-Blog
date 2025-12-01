@@ -8,7 +8,11 @@ function App() {
 
   return (
     <CommentProvider>
-      <Blog />
+      <main className="min-h-screen overflow-x-hidden">
+        <div className="overflow-hidden">
+         <Blog />
+        </div>
+      </main>
     </CommentProvider>
   );
 }

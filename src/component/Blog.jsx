@@ -18,9 +18,9 @@ const Blog = () => {
   };
 
   return (
-    <section className="bg-gray-100 min-h-screen py-10">
+    <section className="container bg-gray-100 flex flex-col-reverse md:flex-row items-center justify-between mx-auto px-4 sm:px-6 lg:px-8">
 
-      <div className="flex flex-col mx-auto w-full max-w-2xl px-4">
+      <div className="flex flex-col mx-auto w-full max-w-2xl px-2">
         {comments.map((comment) => (
           <CommentCard key={comment.id} comment={comment} />
         ))}
